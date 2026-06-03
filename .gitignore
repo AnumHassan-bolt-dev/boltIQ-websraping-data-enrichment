@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+
+# Local exports (may contain PII)
+test_logs/
+exports/
+*.csv
+*.jsonl
+
+.ipynb_checkpoints/
