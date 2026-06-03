@@ -2,6 +2,8 @@
 
 Exploration tooling for [DataShake](https://www.datashake.com/) APIs: Social Search, Review Scraper, and Ecommerce Search.
 
+> **Branch:** Use `clean` for the current tree (single commit, no smoke notebook). Legacy `main` may still exist until an org admin sets `clean` as the default branch.
+
 ## Contents
 
 | Path | Description |
